@@ -8,7 +8,7 @@ Kódy pre web fullgas.shop (Shoptet).
   napr. `/prilby-na-motokross-a-enduro/detska-motokrosova-prilba-acerbis-profile-junior-22-06-cierna-zlta/#widget`.
 - Skript ho nahradí kartou: fotka, názov, dostupnosť (Skladom / Na objednávku), tlačidlo Pozrieť.
 - Vypredaný alebo zmazaný produkt sa nezobrazí. Odkazy bez `#widget` ostanú obyčajné.
-- Načítava sa v Shoptet admin → HTML kódy → Pätička:
+- Načítava sa v Shoptet admin → HTML kódy → Hlavička (pätička je skoro plná, limit 8192 znakov):
   `<script src="https://cdn.jsdelivr.net/gh/ktzeurope/fullgas-web@main/widget/fg-ap.js" defer></script>`
 - jsDelivr drží súbor v cache až 12 h. Po zmene: https://purge.jsdelivr.net/gh/ktzeurope/fullgas-web@main/widget/fg-ap.js
 
