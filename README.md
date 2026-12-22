@@ -8,13 +8,26 @@ Kódy pre web fullgas.shop (Shoptet).
   napr. `/prilby-na-motokross-a-enduro/detska-motokrosova-prilba-acerbis-profile-junior-22-06-cierna-zlta/#widget`.
 - Skript ho nahradí kartou: fotka, názov, dostupnosť (Skladom / Na objednávku), tlačidlo Pozrieť.
 - Vypredaný alebo zmazaný produkt sa nezobrazí. Odkazy bez `#widget` ostanú obyčajné.
-- Načítava sa v Shoptet admin → HTML kódy → Hlavička (pätička je skoro plná, limit 8192 znakov):
+- Načítava sa v Shoptet admin → HTML kódy → Hlavička:
   `<script src="https://cdn.jsdelivr.net/gh/ktzeurope/fullgas-web@main/widget/fg-ap.js" defer></script>`
-- jsDelivr drží súbor v cache až 12 h. Po zmene: https://purge.jsdelivr.net/gh/ktzeurope/fullgas-web@main/widget/fg-ap.js
+- jsDelivr drží súbory v cache až 12 h. Po zmene premazať: https://purge.jsdelivr.net/gh/ktzeurope/fullgas-web@main/<cesta k súboru>
+
+## css/fg-filter-model.css – filter Kryty pod motor
+
+V kategóriách s filtrom Motocykel (209) a Model (224) ukáže v Modeli len modely zaškrtnutej značky. Novú značku pridaj ako ďalší riadok podľa vzoru. Načítava sa bez blokovania stránky (`media="print" onload`).
+
+## js/fg.js – drobné úpravy
+
+- text pri súhlase Heureka v údajoch zákazníka,
+- názov varianty pod obrázkom varianty na detaile produktu.
+
+## Čo ostáva priamo v Shoptete
+
+Len CSS, ktoré musí platiť hneď pri vykreslení (inak by stránka „blikla“): skrytie slidera, prázdnych kategórií, neaktívnych hodnôt filtra, poradie filtrov a CSS variantov s obrázkom.
 
 ## shoptet/
 
-Záloha HTML kódov zo Shoptet admin (HTML kódy). Limit Shoptetu je 8192 znakov na pole.
+Aktuálny obsah HTML kódov v Shoptet admin (HTML kódy). Pri zmene v admine aktualizovať aj tu. Pôvodné verzie sú v histórii commitov.
 - `hlavicka-header.html` – Hlavička
 - `pata-footer.html` – Pätička
 
