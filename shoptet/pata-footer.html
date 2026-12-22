@@ -1,0 +1,72 @@
+<script type="text/javascript">
+if(dataLayer[0].shoptet.pageType == "customerDetails") {
+	$('[for="consentsheurekaConsent"]')[0].firstChild.nodeValue = "";
+	$('[for="consentsheurekaConsent"]').prepend("Nechcem získať <strong>5€ zľavu</strong> na ďalší nákup v prípade spokojnosti a kladnej recenzie v dotazníku. ");
+}
+</script>
+
+
+<!--( original script -------------------------------------)
+<!--script type="text/javascript" src="https://cdn.jsdelivr.net/npm/js-cookie@3.0.1/dist/js.cookie.min.js" ></script-->
+<!--script type="text/javascript">
+if($("body").hasClass("in-nahradne-diely-2") || $("#navigation-1 a[href='/kategoria/nahradne-diely-2/']").length > 0 ) {
+function showSelection() {
+  	$.get("https://shoptet.onclck.cz/fullgas.shop/selection.html?" + Math.floor(Date.now() / 1000), {}, function(data) {    
+	  	if($("#cust-filter").length > 0) return;
+      $(".category-title").after(data);
+    });
+  }
+	
+  document.addEventListener("ShoptetDOMPageContentLoaded", function() {
+    showSelection();
+  });
+  showSelection();
+}
+<script type="text/javascript">
+if(dataLayer[0].shoptet.pageType == "customerDetails") {
+	$('[for="consentsheurekaConsent"]')[0].firstChild.nodeValue = "";
+	$('[for="consentsheurekaConsent"]').prepend("Nechcem získať <strong>5€ zľavu</strong> na ďalší nákup v prípade spokojnosti a kladnej recenzie v dotazníku. ");
+}
+
+</script-->
+
+
+
+<style id="fg-var-css">/* Varianty s obrazkom: vacsie + nazov */
+#simple-variants label.advanced-parameter.has-image{width:auto!important;height:auto!important;margin:0 10px 10px 0!important;text-align:center;vertical-align:top;cursor:pointer}
+#simple-variants label.has-image .advanced-parameter-inner{width:78px!important;height:78px!important;padding:3px;border:2px solid #d5d5d5!important;border-radius:6px;background:#fff;box-sizing:border-box;display:block;overflow:hidden}
+#simple-variants label.has-image .advanced-parameter-inner img{width:100%!important;height:100%!important;object-fit:contain;transform:scale(1.25)}
+#simple-variants label.has-image:hover .advanced-parameter-inner{border-color:#888!important}
+#simple-variants label.has-image:has(input:checked) .advanced-parameter-inner{border-color:#e05a00!important;box-shadow:0 0 0 1px #e05a00}
+#simple-variants .fg-var-name{display:block;max-width:78px;margin-top:4px;font-size:12px;line-height:1.25;color:#333}
+#simple-variants label.has-image:has(input:checked) .fg-var-name{font-weight:700}
+</style>
+<script>/* Varianty s obrazkom: nazov hodnoty pod obrazok */
+(function(){function fgVar(){document.querySelectorAll('#simple-variants label.has-image').forEach(function(l){if(l.querySelector('.fg-var-name'))return;var i=l.querySelector('.advanced-parameter-inner');if(!i)return;var t=i.getAttribute('data-original-title')||i.getAttribute('title')||'';t=t.indexOf(':')>-1?t.split(':').slice(1).join(':').trim():t.trim();if(!t)return;var s=document.createElement('span');s.className='fg-var-name';s.textContent=t;i.insertAdjacentElement('afterend',s);});}
+if(document.readyState!=='loading')fgVar();else document.addEventListener('DOMContentLoaded',fgVar);document.addEventListener('ShoptetDOMContentLoaded',fgVar);})();
+</script>
+<style type="text/css">/* Filter Model: dalsie znacky (pokracovanie z hlavicky, limit 8192 znakov) */
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="DUCATI"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="DUCATI "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="KOVE"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="KOVE "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="RIEJU"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="RIEJU "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="TM"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="TM "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="BMW"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="BMW "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="VOGE"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="VOGE "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="VENT"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="VENT "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="STARK FUTURE"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="STARK FUTURE "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="TALARIA"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="TALARIA "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="Univerzálny"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="Univerzálny "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="MORINI"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="MORINI "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="QJ MOTOR"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="QJ MOTOR "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="GUZZI"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="GUZZI "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="MV AGUSTA"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="MV AGUSTA "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="SWM"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="SWM "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="ZONTES"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="ZONTES "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="BRIXTON"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="BRIXTON "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="PIAGGIO"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="PIAGGIO "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="MALAGUTI"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="MALAGUTI "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="KYMCO"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="KYMCO "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="GILERA"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="GILERA "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="BUELL"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="BUELL "]:not(:disabled)) {display:block;}
+</style>
+<script src="https://cdn.jsdelivr.net/gh/ktzeurope/fullgas-web@main/widget/fg-ap.js" defer></script>

@@ -1,0 +1,47 @@
+<!--style type="text/css">.category-perex.empty-content, .category__secondDescription.empty-content { display: none; }</style-->
+
+<style type="text/css"> div.slider-wrapper {display: none;} </style>
+<!--style type="text/css">div.filter-section-manufacturer {display: none;} </style-->
+
+<style type="text/css">/* Kryty pod motor: filter Model az po vybere znacky */ #category-filter-hover:has(.filter-section-parametric-id-209):not(:has(.filter-section-parametric-id-209 input:checked)) .filter-section-parametric-id-224 {display:none;} body.subtype-category-parametric .filter-section-parametric-id-224 fieldset > div:has(> input:disabled) {display:none;}</style>
+
+<style type="text/css">/* Kryty pod motor: filter Model len modely zaskrtnutej znacky vo filtri Motocykel (funguje aj po AJAX prechode) */
+#category-filter-hover:has(.filter-section-parametric-id-209 input:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"]) {display:none;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="AJP"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="AJP "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="BETA"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="BETA "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="BIMOTA"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="BIMOTA "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="CFMOTO"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="CFMOTO "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="FANTIC"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="FANTIC "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="GAS GAS"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="GAS GAS "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="HONDA"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="HONDA "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="HUSABERG"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="HUSABERG "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="HUSQVARNA"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="HUSQVARNA "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="KAWASAKI"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="KAWASAKI "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="KTM"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="KTM "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="BENELLI"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="BENELLI "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="APRILIA"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="APRILIA "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="ROYAL ENFIELD"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="ROYAL ENFIELD "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="TRIUMPH"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="TRIUMPH "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="SHERCO"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="SHERCO "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="SUZUKI"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="SUZUKI "]:not(:disabled)) {display:block;}
+#category-filter-hover:has(.filter-section-parametric-id-209 input[value="YAMAHA"]:checked) .filter-section-parametric-id-224 fieldset > div:has(> input[name="pv[]"][value^="YAMAHA "]:not(:disabled)) {display:block;}
+</style>
+
+<style type="text/css">/* Filter: Motocykel (209) nad Model (224) */ #category-filter-hover.visible {display:flex; flex-direction:column;} #category-filter-hover > .filter-section-parametric-id-209 {order:1;} #category-filter-hover > .filter-section-parametric-id-224 {order:2;} #category-filter-hover > .filter-section-count {order:3;}</style>
+
+<style type="text/css"> #category-filter-hover > div:nth-child(1) { display: none } </style>
+
+<!--style>.filter-section input[type="checkbox"]:disabled + label, .filter-section input[type="radio"]:disabled + label {
+display: none;} .filter-section-parametric-id-64 {display: none;} .filter-section-parametric-id-94{display: none;}</style-->
+
+<style>input[type="checkbox"]:disabled+label, input[type="radio"]:disabled+label { display: none; }</style>
+<!-- black friday
+<style type="text/css">.flag.flag-discount {background-color: black;}</style>
+<style>.price-save {font-size: 14px;}</style>
+<style>.flags-extra .price-standard, .flags-extra .price-save {color: yellow;}</style>
+<style>.flag {color: yellow;}</style>-->
+
+<!-- fullgas.shop: skrytie hlášky "Produkty ešte len pripravujeme" v kategóriách bez priamo zaradených produktov (Pitbike, Náhradné diely na Pitbike). Pridané 18.11.2026. -->
+<style>
+.empty-content-category { display: none !important; }
+</style>
