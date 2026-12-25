@@ -8,7 +8,7 @@
       '.fg-ap-card{display:flex;align-items:center;gap:12px;flex:1 1 300px;max-width:520px;border:1px solid #e5e5e5;border-radius:6px;padding:8px 12px 8px 8px;background:#fff;text-decoration:none!important;color:inherit!important;transition:box-shadow .15s}'+
       '.fg-ap-card:hover{box-shadow:0 2px 10px rgba(0,0,0,.12)}'+
       '.fg-ap-img{flex:0 0 140px;height:120px;display:flex;align-items:center;justify-content:center;overflow:hidden}'+
-      '.fg-ap-img img{width:100%;height:100%;object-fit:contain;transform:scale(1.6)}'+
+      '.fg-ap-img img{width:100%;height:100%;object-fit:contain}'+
       '.fg-ap-info{flex:1;min-width:0}'+
       '.fg-ap-name{font-weight:600;font-size:14px;line-height:1.3}'+
       '.fg-ap-av{font-size:13px;margin-top:3px}.fg-ap-av.ok{color:#009901}.fg-ap-av.wait{color:#c77700}'+
